@@ -13,4 +13,4 @@ I also make game mods, for example for [Dwarf Fortress](https://github.com/sebas
 
 ## Elsewhere
 
-[LinkedIn](https://www.linkedin.com/in/sebastian-maute/) · [Newsletter](https://sebastianmaute.substack.com/) · [Ko-fi](https://ko-fi.com/sebastianmaute)
+[LinkedIn](https://www.linkedin.com/in/sebastian-maute/) · [Newsletter](https://sebastianmaute.substack.com/) · [Ko-fi](https://ko-fi.com/sebastianmaute) · [YouTube](https://www.youtube.com/@NotesonLeadershipAI)
