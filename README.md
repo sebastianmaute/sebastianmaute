@@ -11,6 +11,12 @@ I build open-source tools for project management, AI governance and AI security.
 
 I also make game mods, for example for [Dwarf Fortress](https://github.com/sebastianmaute/creationforge-mods) and [Nivalis Nights](https://github.com/sebastianmaute/vortex-nivalisnights).
 
+## Sponsors
+
+If my tools save you time, you can support their development through [GitHub Sponsors](https://github.com/sponsors/sebastianmaute) or [Ko-fi](https://ko-fi.com/sebastianmaute).
+
+No sponsors yet. Monthly sponsors from $10 can be listed here.
+
 ## Elsewhere
 
 [LinkedIn](https://www.linkedin.com/in/sebastian-maute/) · [Newsletter](https://sebastianmaute.substack.com/) · [Ko-fi](https://ko-fi.com/sebastianmaute) · [YouTube](https://www.youtube.com/@NotesonLeadershipAI)
