@@ -6,7 +6,6 @@ I build open-source tools for project management, AI governance and AI security.
 
 - **[AI PM Cockpit](https://github.com/sebastianmaute/aipm-cockpit)**: a project management app with a Claude assistant that knows your project. Runs locally with your own API key. [Video guides](https://www.youtube.com/@aipmcockpit)
 - **[ISC2 AI Security Exam Prep](https://github.com/sebastianmaute/isc2aisecurityexam)**: an unofficial audio course and trainer with lessons, flashcards and practice questions. [Try it in your browser](https://sebastianmaute.github.io/isc2aisecurityexam/)
-- **[Model Card Registry](https://github.com/sebastianmaute/ai-model-card)**: documents AI models, records who approved them, and makes later changes to that history visible.
 - **[AI Token Stack](https://github.com/sebastianmaute/ai-token-stack)**: a Windows installer for tools that reduce token use in Claude Code.
 
 I also make game mods, for example for [Dwarf Fortress](https://github.com/sebastianmaute/creationforge-mods) and [Nivalis Nights](https://github.com/sebastianmaute/vortex-nivalisnights).
